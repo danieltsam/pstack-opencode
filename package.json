@@ -1,0 +1,17 @@
+{
+  "name": "pstack-opencode",
+  "version": "1.0.0",
+  "description": "Vendor-agnostic port of pstack by Lauren Tan (poteto) for OpenCode",
+  "keywords": ["opencode", "pstack", "poteto", "engineering", "skills", "unslop"],
+  "author": "dsam",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dsam/pstack-opencode.git"
+  },
+  "files": [
+    "poteto-mode/",
+    "principles/",
+    "unslop/"
+  ]
+}
