@@ -140,7 +140,3 @@ pstack's core philosophy translates to any coding agent:
 - [Lauren Tan (poteto)](https://x.com/poteto) — Original pstack author
 - [Cursor Plugins](https://github.com/cursor/plugins) — Original pstack repository
 - [OpenCode](https://opencode.ai) — The coding agent this port targets
-
-## License
-
-MIT
